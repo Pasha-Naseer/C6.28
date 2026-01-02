@@ -1,0 +1,10 @@
+#include <iostream>
+#include <cmath>
+using namespace std;
+int main()
+{
+    // just a func
+    cout << sqrt(4) << endl;
+    return 0;
+
+}
