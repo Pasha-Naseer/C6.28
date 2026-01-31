@@ -13,7 +13,7 @@ int main()
     cout << "Goodbye\n";
     return 0;
 
-    // we have 74 keywords in C++
+    // we have 74 keywords in C++ (32 from C)
     // we have two types of keywords:
     // کلمه های رزرو شده - کلمه های استاندارد
 }

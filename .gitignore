@@ -1,2 +1,8 @@
 # .exe files
 *.exe
+
+# test.cpp 
+test.cpp
+
+# lab
+lab.cpp

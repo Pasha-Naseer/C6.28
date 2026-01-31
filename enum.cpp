@@ -4,7 +4,7 @@ using namespace std;
 enum Day{
     SAT,
     SUN,
-    MON,
+    MON=5,
     TUE,
     WED,
     THU,
@@ -18,7 +18,7 @@ enum Day{
 
 int main()
 {
-    Day today = SUN;
+    Day today = TUE;
     cout << today << endl;
     return 0;
 }

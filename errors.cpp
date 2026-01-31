@@ -31,6 +31,7 @@ int main()
     cout << z << endl;
     if (z==0) cout << "z == 0.\n";
     else cout << "z does not equal 0.\n";
+    cout << "z = " << z << endl;
 
 
     cout << sqrt(-9) << endl; // nan -> not a number
